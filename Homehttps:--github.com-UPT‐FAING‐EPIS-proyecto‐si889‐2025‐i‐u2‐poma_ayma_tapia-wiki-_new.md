@@ -26,23 +26,21 @@ Vanguard Money es una aplicación diseñada para **optimizar la gestión financi
 
 ---
 
+## 📌 Roadmap  
+📍 Aquí puedes ver el plan de desarrollo del proyecto:  
+
+![Roadmap](https://github.com/proyecto-si889-2025-i-u2-poma_ayma_tapia/documentos_md/img/Aspose.Words.de904471-d246-4f5d-b372-a9390722b9c5.003.jpeg)
+
+Si necesitas hacer ajustes en el **Roadmap**, como añadir etapas específicas o detalles adicionales, ¡puedo ayudarte! 🚀  
+
+---
+
 ## 🛠️ Tecnologías Utilizadas  
 | Tecnología | Uso |
 |------------|---------------------------|
 | 🔥 **Firebase** | Autenticación y almacenamiento en la nube |
 | 🦋 **Flutter** | Desarrollo de la interfaz de usuario |
 | 🔗 **GitHub** | Gestión del código y colaboración |
-
----
-
-## 📌 Roadmap  
-| 🚀 Fase | 📋 Descripción |
-|---------|--------------|
-| 🔍 **Investigación** | Análisis de necesidades y estudio de mercado |
-| 🎨 **Diseño** | Creación de interfaces y estructura de la aplicación |
-| ⚙️ **Desarrollo** | Programación y puesta en marcha de las funcionalidades |
-| 🧪 **Pruebas** | Evaluación de desempeño y corrección de errores |
-| 🚀 **Lanzamiento** | Publicación y distribución |
 
 ---
 
