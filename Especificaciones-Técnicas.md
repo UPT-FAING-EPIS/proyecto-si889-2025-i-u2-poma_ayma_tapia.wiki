@@ -178,30 +178,6 @@ service cloud.firestore {
 
 ---
 
-## 🔄 Mejoras Futuras
-
-### 🎯 Roadmap Técnico
-
-#### Q3 2025
-- [ ] **Migración a Riverpod 2.0**
-- [ ] **Implementación de tests E2E**
-- [ ] **Optimización de bundle size**
-- [ ] **Integración con Firebase Analytics**
-
-#### Q4 2025
-- [ ] **Migración a Flutter 3.15+**
-- [ ] **Implementación de PWA**
-- [ ] **Soporte offline mejorado**
-- [ ] **Integración con servicios de terceros**
-
-#### 2026
-- [ ] **Arquitectura de microservicios**
-- [ ] **Implementación de GraphQL**
-- [ ] **AI/ML integrations**
-- [ ] **Multi-tenant support**
-
----
-
 ## 🛠️ Instalación y Configuración
 
 ### 📋 Pre-requisitos
