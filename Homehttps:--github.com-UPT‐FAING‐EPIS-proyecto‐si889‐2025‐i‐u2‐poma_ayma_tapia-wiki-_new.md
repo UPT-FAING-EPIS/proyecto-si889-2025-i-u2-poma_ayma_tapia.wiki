@@ -14,10 +14,10 @@
 | Nombre | ID | Perfil |
 |--------|------|--------|
 | 🏅 **Ayma Choque, Erick Yoel** | 2021072616 | [GitHub](https://github.com/ea2021072616) |
-| 🎓 **Poma Machicado, Fabiola Estefani** | 2021070030 | [GitHub](#) |
+| 🎓 **Poma Machicado, Fabiola Estefani** | 2021070030 | [GitHub](https://github.com/fabipm) |
 | 💡 **Tapia Vargas, Dylan Yariet** | 2021072630 | [GitHub](#) |
 
-_(Puedes agregar los enlaces de los otros integrantes cuando los tengas)_  
+_(Puedes agregar el enlace de Dylan cuando lo tengas)_  
 
 ---
 
@@ -31,7 +31,7 @@ Vanguard Money es una aplicación diseñada para **optimizar la gestión financi
 
 ![Roadmap](https://raw.githubusercontent.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/main/documentos_md/img/Aspose.Words.de904471-d246-4f5d-b372-a9390722b9c5.003.jpeg)
 
-
+Si necesitas modificar el **Roadmap**, puedo ayudarte a estructurarlo en formato de tabla o añadir detalles adicionales. 🚀  
 
 ---
 
