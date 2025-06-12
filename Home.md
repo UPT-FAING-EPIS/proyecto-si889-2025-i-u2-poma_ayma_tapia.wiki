@@ -16,13 +16,6 @@
 
 ---
 
-## 📌 Información General
-
-- **Fecha de inicio:** [Fecha]
-- **Ubicación:** [Ubicación]
-- **Repositorio:** [GitHub](https://github.com/tu-repo)
-
----
 
 ## 👤 Equipo de Desarrollo
 
@@ -72,19 +65,12 @@ Visualiza el plan de desarrollo del proyecto:
 - 📝 [Estándares de Programación](Estandares-de-Programacion)
 - 📈 [Informe Final](Informe-Final)
 
----
-
-## 📑 Documentación Oficial
-
-Consulta la documentación detallada del proyecto aquí:  
-🔗 [Documentación Completa](https://tu-documentacion.com)
 
 ---
 
 ## 🌐 Recursos y Enlaces
 
 - [Repositorio en GitHub](https://github.com/tu-repo)
-- [Blog del Proyecto](https://tu-blog.com)
 
 ---
 
