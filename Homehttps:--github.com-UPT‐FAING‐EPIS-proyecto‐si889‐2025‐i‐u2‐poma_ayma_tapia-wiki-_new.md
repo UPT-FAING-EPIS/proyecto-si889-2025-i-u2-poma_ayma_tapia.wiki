@@ -29,9 +29,9 @@ Vanguard Money es una aplicación diseñada para **optimizar la gestión financi
 ## 📌 Roadmap  
 📍 Aquí puedes ver el plan de desarrollo del proyecto:  
 
-![Roadmap](https://github.com/proyecto-si889-2025-i-u2-poma_ayma_tapia/documentos_md/img/Aspose.Words.de904471-d246-4f5d-b372-a9390722b9c5.003.jpeg)
+![Roadmap](https://raw.githubusercontent.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/main/documentos_md/img/Aspose.Words.de904471-d246-4f5d-b372-a9390722b9c5.003.jpeg)
 
-Si necesitas hacer ajustes en el **Roadmap**, como añadir etapas específicas o detalles adicionales, ¡puedo ayudarte! 🚀  
+Si necesitas modificar el **Roadmap**, puedo ayudarte a estructurarlo en formato de tabla o añadir detalles adicionales. 🚀  
 
 ---
 
