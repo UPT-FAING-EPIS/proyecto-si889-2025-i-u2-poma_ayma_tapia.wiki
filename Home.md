@@ -1,4 +1,4 @@
-# 🚀 **Vanguard Money**  
+# 💰 **Vanguard Money**  
 _App de Gestión Financiera para el Registro y Análisis de Gastos Personales_
 
 ## 👥 **Integrantes**  
@@ -10,12 +10,10 @@ _App de Gestión Financiera para el Registro y Análisis de Gastos Personales_
 Vanguard Money es una aplicación diseñada para facilitar el seguimiento de gastos personales, proporcionando herramientas de análisis financiero para ayudar a los usuarios a tomar decisiones informadas sobre su economía.
 
 ## 🛠️ **Tecnologías Utilizadas**  
-Aquí puedes incluir los iconos de las herramientas que usaste:  
-- 🐍 **Python** para el backend  
-- 🏗️ **Django** para la estructura web  
-- 🗄️ **SQLite** para la base de datos  
-- 🎨 **Figma** para el diseño de interfaz  
-- 🔗 **GitHub** para la gestión del código  
+Aquí están las herramientas clave del proyecto:  
+- 🔥 **Firebase** – Autenticación y almacenamiento en la nube  
+- 🦋 **Flutter** – Desarrollo de la interfaz de usuario  
+- 🔗 **GitHub** – Gestión del código y colaboración  
 
 ## 📌 **Roadmap**  
 | 🚀 Fase | 📋 Descripción |
