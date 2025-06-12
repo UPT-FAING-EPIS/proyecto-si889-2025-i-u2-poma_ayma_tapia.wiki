@@ -8,51 +8,34 @@
 1. [Introducción](#introducción)
 2. [Propósito](#propósito)
 3. [Alcance](#alcance)
-4. [Definiciones, Siglas y Abreviaturas](#definiciones-siglas-y-abreviaturas)
+4. [Definiciones y Abreviaturas](#definiciones-y-abreviaturas)
 5. [Referencias](#referencias)
 6. [Visión General](#visión-general)
 7. [Posicionamiento](#posicionamiento)
-    - [Oportunidad de negocio](#oportunidad-de-negocio)
-    - [Definición del problema](#definición-del-problema)
-8. [Descripción de los interesados y usuarios](#descripción-de-los-interesados-y-usuarios)
-    - [Resumen de los interesados](#resumen-de-los-interesados)
-    - [Resumen de los usuarios](#resumen-de-los-usuarios)
-    - [Entorno de usuario](#entorno-de-usuario)
-    - [Perfiles de los interesados](#perfiles-de-los-interesados)
-    - [Perfiles de los usuarios](#perfiles-de-los-usuarios)
-    - [Necesidades de los interesados y usuarios](#necesidades-de-los-interesados-y-usuarios)
+8. [Interesados y Usuarios](#interesados-y-usuarios)
 9. [Vista General del Producto](#vista-general-del-producto)
-    - [Perspectiva del producto](#perspectiva-del-producto)
-    - [Resumen de capacidades](#resumen-de-capacidades)
-    - [Suposiciones y dependencias](#suposiciones-y-dependencias)
-    - [Costos y precios](#costos-y-precios)
-    - [Licenciamiento e instalación](#licenciamiento-e-instalación)
-10. [Características del producto](#características-del-producto)
-    - [Restricciones](#restricciones)
-    - [Rangos de calidad](#rangos-de-calidad)
-    - [Precedencia y prioridad](#precedencia-y-prioridad)
-    - [Otros requerimientos del producto](#otros-requerimientos-del-producto)
+10. [Características del Producto](#características-del-producto)
 11. [Conclusiones](#conclusiones)
 12. [Recomendaciones](#recomendaciones)
 13. [Bibliografía](#bibliografía)
 
 ---
 
-## Introducción
+## 1. Introducción
 
-La gestión financiera personal es crucial para la estabilidad económica y la calidad de vida. Muchas personas enfrentan dificultades al administrar sus ingresos y gastos, lo que puede derivar en problemas como el sobreendeudamiento y la falta de ahorros. Aunque existen herramientas digitales, suelen ser genéricas y poco adaptadas a las necesidades reales de los usuarios.
+La gestión financiera personal es crucial para la estabilidad económica y la calidad de vida. Muchas personas enfrentan dificultades al administrar sus ingresos y gastos, lo que puede derivar en sobreendeudamiento y falta de ahorros. Aunque existen herramientas digitales, suelen ser genéricas y poco adaptadas a las necesidades reales de los usuarios.
 
 Este proyecto propone una aplicación móvil que permite registrar y analizar gastos de manera sencilla e intuitiva, con funcionalidades como categorización de ingresos y egresos, reportes detallados, gráficos interactivos y escaneo de boletas mediante IA.
 
 ---
 
-## Propósito
+## 2. Propósito
 
 Proporcionar a los usuarios una herramienta eficiente y accesible para la gestión de sus finanzas personales. La aplicación permitirá registrar ingresos, generar reportes detallados y visualizar patrones de gasto, facilitando la toma de decisiones informadas y fomentando hábitos financieros saludables.
 
 ---
 
-## Alcance
+## 3. Alcance
 
 - Registrar ingresos categorizados.
 - Visualizar gráficos y reportes detallados sobre las finanzas.
@@ -64,7 +47,7 @@ Proporcionar a los usuarios una herramienta eficiente y accesible para la gesti�
 
 ---
 
-## Definiciones, Siglas y Abreviaturas
+## 4. Definiciones y Abreviaturas
 
 - **Gestión financiera personal:** Administración de ingresos, gastos, ahorros e inversiones.
 - **Egresos:** Dinero gastado en bienes o servicios.
@@ -74,7 +57,7 @@ Proporcionar a los usuarios una herramienta eficiente y accesible para la gesti�
 
 ---
 
-## Referencias
+## 5. Referencias
 
 - González et al. (2023): La educación financiera es fundamental para una vida financiera saludable.
 - Ramírez (2020): Aplicativos móviles mejoran la gestión financiera personal.
@@ -83,7 +66,7 @@ Proporcionar a los usuarios una herramienta eficiente y accesible para la gesti�
 
 ---
 
-## Visión General
+## 6. Visión General
 
 La aplicación permitirá a los usuarios registrar y monitorear sus gastos de manera automática mediante el escaneo de facturas y boletas con la cámara del celular. Utilizará IA basada en reconocimiento de imágenes para identificar y extraer datos relevantes, como productos, precios, fechas y totales, de forma precisa y eficiente.
 
@@ -91,14 +74,12 @@ El sistema organizará automáticamente esta información, facilitando el seguim
 
 ---
 
-## Posicionamiento
+## 7. Posicionamiento
 
-### Oportunidad de negocio
-
+**Oportunidad de negocio:**  
 El manejo de finanzas personales sigue siendo un reto. La IA con reconocimiento de imágenes permite automatizar el registro de gastos desde boletas y facturas, eliminando fricciones y mejorando la experiencia del usuario. El producto es ideal para personas y pequeños negocios que buscan una solución moderna y accesible.
 
-### Definición del problema
-
+**Definición del problema:**  
 - Falta de visibilidad sobre hábitos de consumo.
 - Dificultad para establecer presupuestos y ahorrar.
 - Pérdida de control sobre ingresos y egresos.
@@ -106,73 +87,52 @@ El manejo de finanzas personales sigue siendo un reto. La IA con reconocimiento 
 
 ---
 
-## Descripción de los interesados y usuarios
+## 8. Interesados y Usuarios
 
-### Resumen de los interesados
+**Interesados:**  
+- Equipo de desarrollo: Diseño, desarrollo y mantenimiento.
+- Inversores: Viabilidad comercial y retorno de inversión.
+- Usuarios finales: Usarán la app para gestionar sus finanzas.
+- Entidades externas: Instituciones financieras y comercios para integraciones.
 
-- **Equipo de desarrollo:** Diseño, desarrollo y mantenimiento.
-- **Inversores:** Viabilidad comercial y retorno de inversión.
-- **Usuarios finales:** Usarán la app para gestionar sus finanzas.
-- **Entidades externas:** Instituciones financieras y comercios para integraciones.
+**Usuarios:**  
+- Usuarios individuales: Control de gastos personales.
+- Emprendedores/pequeños negocios: Registro simple de ingresos y egresos.
+- Usuarios con poca experiencia: Interfaz intuitiva y visual.
 
-### Resumen de los usuarios
-
-- **Usuarios individuales:** Control de gastos personales.
-- **Emprendedores/pequeños negocios:** Registro simple de ingresos y egresos.
-- **Usuarios con poca experiencia:** Interfaz intuitiva y visual.
-
-### Entorno de usuario
-
+**Entorno de usuario:**  
 - Principalmente en Android.
 - Requiere conexión a Internet para sincronización y respaldo.
 - Algunas funciones disponibles sin conexión.
 
-### Perfiles de los interesados
-
-- **Equipo de Desarrollo:** Garantiza funcionalidad y escalabilidad.
-- **Usuarios Finales:** Buscan solución intuitiva y segura.
-
-### Perfiles de los usuarios
-
-- **Usuario Individual:** Prefiere solución simple y automatizada.
-
-### Necesidades de los interesados y usuarios
-
-- **Equipo:** Requisitos claros y tecnologías adecuadas.
-- **Inversores:** Modelo de negocio sólido.
-- **Entidades:** Compatibilidad y seguridad.
-- **Usuarios:** Facilidad de uso, automatización, reportes claros y seguridad.
+**Necesidades:**  
+- Facilidad de uso, automatización, reportes claros y seguridad.
 
 ---
 
-## Vista General del Producto
+## 9. Vista General del Producto
 
-### Perspectiva del producto
-
+**Perspectiva del producto:**  
 Solución innovadora que automatiza el registro de gastos mediante IA y reconocimiento de imágenes, diferenciándose de apps tradicionales por su enfoque en la automatización.
 
-### Resumen de capacidades
-
+**Resumen de capacidades:**  
 - Escaneo y reconocimiento de facturas y boletas.
 - Registro y categorización automática de gastos.
 - Reportes y estadísticas visuales.
 - Gestión de presupuestos y alertas.
 - Exportación de datos (PDF, CSV).
 
-### Suposiciones y dependencias
-
+**Suposiciones y dependencias:**  
 - Usuarios con móvil y cámara funcional.
 - Conexión a Internet para IA.
 - Aceptación de términos y políticas de privacidad.
 - Dependencia de servicios en la nube y APIs de IA.
 
-### Costos y precios
+**Costos y precios:**  
+- Versión Gratuita: Funciones básicas, reportes mensuales, anuncios.
+- Premium: Reportes avanzados, escaneo IA, exportación, sin anuncios, alertas avanzadas.
 
-- **Versión Gratuita:** Funciones básicas, reportes mensuales, anuncios.
-- **Premium:** Reportes avanzados, escaneo IA, exportación, sin anuncios, alertas avanzadas.
-
-### Licenciamiento e instalación
-
+**Licenciamiento e instalación:**  
 - Licencia de usuario final (EULA).
 - Cumplimiento GDPR y CCPA.
 - Disponible en Google Play Store.
@@ -180,7 +140,7 @@ Solución innovadora que automatiza el registro de gastos mediante IA y reconoci
 
 ---
 
-## Características del producto
+## 10. Características del Producto
 
 - Escaneo de facturas y boletas con IA.
 - Categorización automática de gastos.
@@ -190,28 +150,24 @@ Solución innovadora que automatiza el registro de gastos mediante IA y reconoci
 - Sincronización entre dispositivos.
 - Interfaz intuitiva.
 
-### Restricciones
-
+**Restricciones:**  
 - Solo Android 10+.
 - Requiere Internet para sincronización y procesamiento.
 - Precisión depende de la calidad de imagen.
 - Cumplimiento de políticas de tiendas de apps.
 
-### Rangos de calidad
-
+**Rangos de calidad:**  
 - Precisión de reconocimiento >99%.
 - Extracción de datos <5 segundos.
 - Interfaz fácil de aprender (<5 minutos).
 
-### Precedencia y prioridad
-
+**Precedencia y prioridad:**  
 - IA para reconocimiento de datos (alta prioridad).
 - Categorización automática (alta).
 - Reportes visuales (media).
 - Presupuestos y alertas (media).
 
-### Otros requerimientos del producto
-
+**Otros requerimientos:**  
 - Cumplimiento legal (GDPR, CCPA).
 - Comunicación segura (HTTPS/TLS 1.2+).
 - API REST para integraciones.
@@ -220,13 +176,13 @@ Solución innovadora que automatiza el registro de gastos mediante IA y reconoci
 
 ---
 
-## Conclusiones
+## 11. Conclusiones
 
 La app busca transformar la gestión financiera personal mediante automatización con IA, facilitando el control y la toma de decisiones. Prioriza la seguridad, privacidad y experiencia de usuario.
 
 ---
 
-## Recomendaciones
+## 12. Recomendaciones
 
 - Realizar pruebas de usabilidad con usuarios reales.
 - Optimizar modelos de IA para alta precisión.
@@ -234,7 +190,7 @@ La app busca transformar la gestión financiera personal mediante automatizació
 
 ---
 
-## Bibliografía
+## 13. Bibliografía
 
 - Claves Financieras. (s.f.). Comparativa de las aplicaciones de finanzas más populares.
 - González, M., Pérez, L., & Torres, J. (2023). Educación financiera desde un enfoque cienciométrico y revisión sistemática. Revista Peruana de Educación Financiera, 12(1), 65-80.
