@@ -1,32 +1,3 @@
-# 🎯 Documento de Visión - App de Gestión Financiera
-
-> **VanguardMoney**: *App de Gestión Financiera para el Registro y Análisis de Gastos Personales*
-
----
-
-## 📋 Información del Proyecto
-
-| Campo | Detalle |
-|---|---|
-| **📚 Curso** | Patrones de Software |
-| **👨‍🏫 Docente** | Ing. Patrick Cuadros |
-| **🏫 Universidad** | Universidad Privada de Tacna |
-| **📅 Fecha** | 2025 |
-
-### 👥 **Equipo de Desarrollo**
-- **Ayma Choque, Erick Yoel** (2021072616)
-- **Poma Machicado, Fabiola Estefani** (2021070030)  
-- **Tapia Vargas, Dylan Yariet** (2021072630)
-
----
-
-## 🗂️ Control de Versiones
-
-| Versión | Hecha por | Revisada por | Aprobada por | Fecha | Motivo |
-|---|---|---|---|---|---|
-| 1.0 | MPV | PC | PC | 11/06/2025 | Versión Original |
-
----
 
 ## 📖 Índice de Contenidos
 
