@@ -63,4 +63,23 @@ Toda la documentación detallada del proyecto está alojada en otra página. Pue
 📝 [Blog del proyecto](https://tu-blog.com)  
 
 
+# App de Gestión Financiera
 
+Bienvenido a la wiki del proyecto de registro y análisis de gastos personales.
+
+## Índice
+
+- [Visión del Proyecto](Visión-del-Proyecto)
+- [Requerimientos](Requerimientos)
+- [Arquitectura](Arquitectura)
+- [Diccionario de Datos](Diccionario-de-Datos)
+- [Estándares de Programación](Estándares-de-Programación)
+- [Informe Final](Informe-Final)
+
+---
+
+**Autores:**  
+Erick Yoel Ayma Choque  
+Fabiola Estefani Poma Machicado  
+Dylan Yariet Tapia Vargas  
+Universidad Privada de Tacna, 2025
