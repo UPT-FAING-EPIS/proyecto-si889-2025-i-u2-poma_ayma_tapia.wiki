@@ -11,11 +11,11 @@
 ---
 
 ## 👥 Equipo de Desarrollo  
-| Nombre | ID | Rol | Perfil |
-|--------|------|------|--------|
-| 🏅 **Ayma Choque, Erick Yoel** | 2021072616 | Desarrollador Backend | [GitHub](https://github.com/ea2021072616) |
-| 🎓 **Poma Machicado, Fabiola Estefani** | 2021070030 | Diseñadora UX/UI | [GitHub](#) |
-| 💡 **Tapia Vargas, Dylan Yariet** | 2021072630 | Desarrollador Frontend | [GitHub](#) |
+| Nombre | ID | Perfil |
+|--------|------|--------|
+| 🏅 **Ayma Choque, Erick Yoel** | 2021072616 | [GitHub](https://github.com/ea2021072616) |
+| 🎓 **Poma Machicado, Fabiola Estefani** | 2021070030 | [GitHub](#) |
+| 💡 **Tapia Vargas, Dylan Yariet** | 2021072630 | [GitHub](#) |
 
 _(Puedes agregar los enlaces de los otros integrantes cuando los tengas)_  
 
