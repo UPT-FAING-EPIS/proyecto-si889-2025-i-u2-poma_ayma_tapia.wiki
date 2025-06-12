@@ -1,18 +1,26 @@
-# **Vanguard Money**  
+# 🚀 **Vanguard Money**  
 _App de Gestión Financiera para el Registro y Análisis de Gastos Personales_
 
-## 📌 **Integrantes**  
-- **Ayma Choque, Erick Yoel** _(2021072616)_  
-- **Poma Machicado, Fabiola Estefani** _(2021070030)_  
-- **Tapia Vargas, Dylan Yariet** _(2021072630)_  
+## 👥 **Integrantes**  
+- 🏅 **Ayma Choque, Erick Yoel** _(2021072616)_  
+- 🎓 **Poma Machicado, Fabiola Estefani** _(2021070030)_  
+- 💡 **Tapia Vargas, Dylan Yariet** _(2021072630)_  
 
-## 🏆 **Objetivo del Proyecto**  
+## 🎯 **Objetivo del Proyecto**  
 Vanguard Money es una aplicación diseñada para facilitar el seguimiento de gastos personales, proporcionando herramientas de análisis financiero para ayudar a los usuarios a tomar decisiones informadas sobre su economía.
 
-## 🚀 **Roadmap**  
-| Fase | Descripción |
-|------|------------|
-| 📌 **Investigación** | Análisis de necesidades y estudio de mercado |
+## 🛠️ **Tecnologías Utilizadas**  
+Aquí puedes incluir los iconos de las herramientas que usaste:  
+- 🐍 **Python** para el backend  
+- 🏗️ **Django** para la estructura web  
+- 🗄️ **SQLite** para la base de datos  
+- 🎨 **Figma** para el diseño de interfaz  
+- 🔗 **GitHub** para la gestión del código  
+
+## 📌 **Roadmap**  
+| 🚀 Fase | 📋 Descripción |
+|---------|--------------|
+| 🔍 **Investigación** | Análisis de necesidades y estudio de mercado |
 | 🎨 **Diseño** | Creación de interfaces y estructura de la aplicación |
 | ⚙️ **Desarrollo** | Programación y puesta en marcha de las funcionalidades |
 | 🧪 **Pruebas** | Evaluación de desempeño y corrección de errores |
@@ -29,6 +37,6 @@ Aquí encontrarás toda la documentación del proyecto:
 Toda la documentación detallada del proyecto está alojada en otra página. Puedes acceder a ella en el siguiente enlace:  
 🔗 [Documentación Completa](https://tu-documentacion.com)  
 
-## 📌 **Recursos y Enlaces**  
-- [Repositorio en GitHub](https://github.com/tu-repo)  
-- [Blog del proyecto](https://tu-blog.com)  
+## 🌐 **Recursos y Enlaces**  
+- 🔗 [Repositorio en GitHub](https://github.com/tu-repo)  
+- 📝 [Blog del proyecto](https://tu-blog.com)  
