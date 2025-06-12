@@ -25,6 +25,10 @@ Aquí encontrarás toda la documentación del proyecto:
 - 📊 [Análisis financiero](./Analisis_financiero.md)  
 - ⚙️ [Mantenimiento y mejoras](./Mantenimiento_y_mejoras.md)  
 
+## 📑 **Documentación Oficial**  
+Toda la documentación detallada del proyecto está alojada en otra página. Puedes acceder a ella en el siguiente enlace:  
+🔗 [Documentación Completa](https://tu-documentacion.com)  
+
 ## 📌 **Recursos y Enlaces**  
 - [Repositorio en GitHub](https://github.com/tu-repo)  
-- [Documentación oficial](https://tu-documentacion.com)  
+- [Blog del proyecto](https://tu-blog.com)  
