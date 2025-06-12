@@ -192,14 +192,6 @@ flutter devices
 flutter doctor
 ```
 
-### ⚙️ Variables de Entorno
-```env
-FIREBASE_API_KEY=your_api_key
-FIREBASE_PROJECT_ID=your_project_id
-FIREBASE_MESSAGING_SENDER_ID=your_sender_id
-FIREBASE_APP_ID=your_app_id
-```
-
 ### 🚀 Comandos de Build
 ```bash
 # Desarrollo
@@ -216,13 +208,6 @@ flutter build web
 ```
 
 ---
-
-## 📞 Soporte Técnico
-
-### 🆘 Contacto del Equipo
-- **Lead Developer**: [Nombre del líder técnico]
-- **Backend Specialist**: [Especialista en Firebase]
-- **UI/UX Developer**: [Especialista en Flutter UI]
 
 ### 📚 Recursos Adicionales
 - [Documentación de Flutter](https://flutter.dev/docs)
