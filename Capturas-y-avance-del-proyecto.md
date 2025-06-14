@@ -8,7 +8,7 @@ Estas son las imágenes que reflejan las funcionalidades clave que ya hemos impl
 
 ### 1. **Pantalla de Inicio (Dashboard)**
 
-![Pantalla de Inicio](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/documentos_md/img/login.png)
+![Pantalla de Inicio](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/blob/main/documentos_md/img/login.png)
 
 **Descripción**: La pantalla principal donde los usuarios pueden visualizar sus resúmenes financieros, categorías de gasto, ingresos y gráficos interactivos. Esta función está **completamente operativa** y lista para el lanzamiento.
 
