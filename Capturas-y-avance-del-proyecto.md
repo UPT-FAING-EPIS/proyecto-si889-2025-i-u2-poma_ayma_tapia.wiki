@@ -8,37 +8,37 @@ Estas son las imágenes que reflejan las funcionalidades clave que ya hemos impl
 
 ### 1. **Pantalla de Inicio (Dashboard)**
 
-![Pantalla de Inicio](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/blob/main/documentos_md/img/login.png)
+<img src="https://raw.githubusercontent.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/main/documentos_md/img/login.png" width="500"/>
 
 **Descripción**: La pantalla principal donde los usuarios pueden visualizar sus resúmenes financieros, categorías de gasto, ingresos y gráficos interactivos. Esta función está **completamente operativa** y lista para el lanzamiento.
 
 ### 2. **Pantalla Principal - Resumen Financiero**
 
-![Pantalla Principal](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/blob/main/documentos_md/img/pantallaprincipal.png)
+<img src="https://raw.githubusercontent.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/main/documentos_md/img/pantallaprincipal.png" width="500"/>
 
 **Descripción**: Esta es la vista donde los usuarios pueden ver un resumen detallado de sus finanzas: ingresos, egresos, ahorros y otros detalles importantes. **Funcionalidad completada**.
 
 ### 3. **Planes de Ahorro**
 
-![Planes de Ahorro](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/blob/main/documentos_md/img/planes.png)
+<img src="https://raw.githubusercontent.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/main/documentos_md/img/planes.png" width="500"/>
 
 **Descripción**: Esta sección permite a los usuarios establecer y seguir sus metas de ahorro. Ya está **completamente integrada** y en proceso de prueba final.
 
 ### 4. **Análisis de Finanzas**
 
-![Análisis de Finanzas](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/blob/main/documentos_md/img/analisis.png)
+<img src="https://raw.githubusercontent.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/main/documentos_md/img/analisis.png" width="500"/>
 
 **Descripción**: Los gráficos interactivos de análisis financiero permiten a los usuarios visualizar patrones de gastos y ahorros. **Funcionalidad activa** y en fase de ajustes finales.
 
 ### 5. **Perfil de Usuario**
 
-![Perfil de Usuario](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/blob/main/documentos_md/img/perfil.png)
+<img src="https://raw.githubusercontent.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/main/documentos_md/img/perfil.png" width="500"/>
 
 **Descripción**: Aquí los usuarios pueden ver y editar su información personal, además de configurar preferencias y alertas. **En fase de optimización** para una experiencia más intuitiva.
 
 ### 6. **Detalle de Facturación**
 
-![Detalle de Facturación](https://github.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/blob/main/documentos_md/img/detallefactur.png)
+<img src="https://raw.githubusercontent.com/UPT-FAING-EPIS/proyecto-si889-2025-i-u2-poma_ayma_tapia/main/documentos_md/img/detallefactur.png" width="500"/>
 
 **Descripción**: Esta pantalla muestra el detalle completo de las facturas y gastos realizados. **Completado y en fase de pruebas finales.**
 
